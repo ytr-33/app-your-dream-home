@@ -39,6 +39,9 @@ fi
 # ---- Create uploads directory ----
 echo ">>> Ensuring uploads directory exists..."
 mkdir -p /workspace/uploads
+# devcontainer環境ではrootで作成されることがあるため権限を修正
+sudo chown -R "$(whoami):$(whoami)" /workspace/uploads 2>/dev/null || true
+chmod 755 /workspace/uploads
 
 # ---- Git safe directory ----
 git config --global --add safe.directory /workspace

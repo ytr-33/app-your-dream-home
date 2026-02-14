@@ -44,7 +44,8 @@
         "mtxr.sqltools-driver-pg",
         "ms-azuretools.vscode-docker",
         "eamodio.gitlens",
-        "christian-kohler.path-intellisense"
+        "christian-kohler.path-intellisense",
+        "Anthropic.claude-code"
       ]
     }
   },

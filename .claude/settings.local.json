@@ -6,7 +6,25 @@
       "Bash(chmod:*)",
       "Bash(docker build:*)",
       "Bash(docker run:*)",
-      "Bash(docker rmi:*)"
+      "Bash(docker rmi:*)",
+      "Bash(python3:*)",
+      "Bash(node:*)",
+      "Bash(npm:*)",
+      "Bash(pip show:*)",
+      "Bash(pip3 show:*)",
+      "Bash(python -m venv:*)",
+      "Bash(sudo chown:*)",
+      "Bash(source .venv/bin/activate)",
+      "Bash(pip install:*)",
+      "Bash(pg_isready:*)",
+      "Bash(DATABASE_URL=postgresql://postgres:postgres@db:5432/property_map alembic stamp:*)",
+      "Bash(NEXT_PUBLIC_API_URL=http://localhost:8000 npm run build:*)",
+      "Bash(npx tsc:*)",
+      "Bash(echo:*)",
+      "Bash(pkill:*)",
+      "Bash(curl:*)",
+      "Bash(__NEW_LINE_03a175a37d8cca20__ echo \"All API tests passed!\")",
+      "Bash(PROP_ID=369be934-b820-486e-9215-46e2d4805170)"
     ]
   }
 }
