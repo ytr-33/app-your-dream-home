@@ -1,0 +1,41 @@
+# Dependencies
+frontend/node_modules/
+backend/.venv/
+backend/__pycache__/
+backend/**/__pycache__/
+backend/**/*.pyc
+
+# Next.js
+frontend/.next/
+frontend/out/
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# IDE
+.vscode/settings.json
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Uploads (persist via Docker volume, don't commit)
+uploads/*
+!uploads/.gitkeep
+
+# Database data
+db/data/
+
+# Python
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+
+# Docker
+*.log
