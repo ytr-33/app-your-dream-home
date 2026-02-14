@@ -45,6 +45,7 @@
         "ms-azuretools.vscode-docker",
         "eamodio.gitlens",
         "christian-kohler.path-intellisense",
+        "GitHub.copilot-chat",
         "Anthropic.claude-code"
       ]
     }
